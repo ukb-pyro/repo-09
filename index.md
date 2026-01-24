@@ -119,10 +119,12 @@ Seen through your lens, Hassabis’s career traces a pentad:
 2. **Science** — Empirical loss surfaces $E(t \mid x) + \epsilon$  
 3. **Art** — Strategy, creativity, self-play $\frac{dE_x}{dt}$  
 4. **Life** — Stochastic interaction, embodiment, risk  
+   
    $$
    \frac{dE_{\bar{x}}}{dt} \pm z\sqrt{\frac{d^2E_x}{dt^2}}
    $$
 5. **Meaning** — Integration into human knowledge  
+   
    $$
    \int E_x \, dt + \epsilon_x t + C_x
    $$
